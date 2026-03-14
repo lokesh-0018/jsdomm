@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stripe - Payments Infrastructure for the Internet</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #635dc5 0%, #a068d9 50%, #d677b5 100%);
+        }
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <img src="https://stripe.com/files/logo/full/stripe-logo-emblem-orange.svg" alt="Stripe" class="h-8 w-auto">
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-purple-600 font-medium">Developers</a>
+                    <a href="#" class="text-gray-700 hover:text-purple-600 font-medium">Pricing</a>
+                    <a href="#" class="text-gray-700 hover:text-purple-600 font-medium">Documentation</a>
+                    <a href="#" class="text-gray-700 hover:text-purple-600 font-medium">Support</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="text-sm font-medium text-gray-700 hover:text-purple-600">Sign in</a>
+                    <a href="#" class="bg-purple-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-purple-700 transition duration-200">
+                        Start for free
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen pt-24 pb-20 flex items-center overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="lg:pr-12">
+                    <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                        Payments infrastructure<br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-orange-500">
+                            for the internet
+                        </span>
+                    </h1>
+                    <p class="text-xl text-white/90 mb-8 max-w-lg leading-relaxed">
+                        Millions of companies of all sizes—from startups to Fortune 500s—use Stripe’s software 
+                        to accept payments, send payouts, and manage their businesses online.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#" class="bg-white text-gray-900 px-8 py-4 rounded-xl font-semibold text-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 inline-flex items-center">
+                            <i class="fas fa-play mr-3 text-purple-600"></i>
+                            Start integrating
+                        </a>
+                        <a href="#" class="border-2 border-white/50 text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-white/20 transition-all duration-300 inline-flex items-center">
+                            <i class="fab fa-github mr-3"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="glass-effect rounded-3xl p-8 backdrop-blur-xl shadow-2xl">
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="bg-white/20 rounded-2xl p-6 backdrop-blur-sm">
+                                <div class="text-2xl font-bold text-white mb-2">$2.3T</div>
+                                <div class="text-white/80 text-sm">Total volume processed</div>
+                            </div>
+                            <div class="bg-white/20 rounded-2xl p-6 backdrop-blur-sm">
+                                <div class="text-2xl font-bold text-white mb-2">135+</div>
+                                <div class="text-white/80 text-sm">Currencies supported</div>
+                            >div>
+                            <div class="bg-white/20 rounded-2xl p-6 backdrop-blur-sm">
+                                <div class="text-2xl font-bold text-white mb-2">100M+</div>
+                                <div class="text-white/80 text-sm">API requests per day</div>
+                            </div>
+                            <div class="bg-white/20 rounded-2xl p-6 backdrop-blur-sm">
+                                <div class="text-2xl font-bold text-white mb-2">9,000+</div>
+                                <div class="text-white/80 text-sm">Employees worldwide</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl font-bold text-gray-900 mb-6">Everything you need to accept payments</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Stripe is the most powerful, flexible, and approachable payment infrastructure 
+                    on the market. Join 8 million+ businesses that use Stripe.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group">
+                    <div class="bg-white p-10 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                            <i class="fas fa-credit-card text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Payments</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Accept and optimize digital payments around the world. 
+                            Increase conversion with intelligent optimization.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="group">
+                    <div class="bg-white p-10 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-blue-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                            <i class="fas fa-shipping-fast text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Checkout</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Convert more visitors into customers with our optimized 
+                            checkout that’s built for your business.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="group">
+                    <div class="bg-white p-10 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-16 h-16 bg-gradient-to-r from-yellow-500 to-orange-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                            <i class="fas fa-bolt text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Connect</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Launch a marketplace or SaaS business faster with our 
+                            prebuilt integrations and platform capabilities.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-32 bg-gradient-to-r from-purple-600 to-indigo-600">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-5xl md:text-6xl font-bold text-white mb-8 leading-tight">
+                Ready to get started?
+            </h2>
+            <p class="text-xl text-white/90 mb-12 max-w-2xl mx-auto">
+                Create and launch a Stripe integration in minutes. No credit card required.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <a href="#" class="bg-white text-purple-600 px-12 py-6 rounded-2xl font-bold text-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 inline-flex items-center">
+                    <i class="fas fa-credit-card mr-3"></i>
+                    Get started
+                </a>
+                <a href="#" class="text-white/90 hover:text-white font-semibold text-xl flex items-center">
+                    Watch demo <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <img src="https://stripe.com/files/logo/full/stripe-wordmark-white.svg" alt="Stripe" class="h-8 w-auto mb-6">
+                    <p class="text-gray-400 text-sm max-w-sm">
+                        Stripe is the best software platform for running an internet business. 
+                        We handle billions of dollars in payments every year for forward-thinking businesses around the world.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-6">Product</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white">Payments</a></li>
+                        <li><a href="#" class="hover:text-white">Billing</a></li>
+                        <li><a href="#" class="hover:text-white">Connect</a></li>
+                        <li><a href="#" class="hover:text-white">Radar</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-6">Developers</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white">Documentation</a></li>
+                        <li><a href="#" class="hover:text-white">API</a></li>
+                        <li><a href="#" class="hover:text-white">Stripe Apps</a></li>
+                        <li><a href="#" class="hover:text-white">Plugins</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-6">Company</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white">About</a></li>
+                        <li><a href="#" class="hover:text-white">Careers</a></li>
+                        <li><a href="#" class="hover:text-white">Newsroom</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-12 text-sm text-gray-400">
+                <p>&copy; 2024 Stripe, Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
